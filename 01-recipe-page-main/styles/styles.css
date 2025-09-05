@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* ★★★★ Body ★★★★ */
+
+body{
+    background-color: #f3e6d8;
+    font-family: "Outfit", sans-serif;
+    font-size: 15px;
+    color: #4d4848;
+    margin:0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ★★★★ Headings ★★★★ */
+
+h1,h2{
+    font-family: "Young Serif", serif;
+    font-weight: 300;
+    margin-bottom: 0;
+}
+
+h1{
+    font-size: 40px;
+}
+
+h3{
+    color: #8d0b82;
+}
+
+h2{
+    color: #854343;
+    font-size: 28px;
+}
+
+/* ★★★★ Containers - Layout ★★★★ */
+
+.recipe-container {
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    margin: 8% auto;
+    width: 50%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.time-container{
+    padding: 0.5rem 1.7rem;
+    margin:0;
+    background-color: #faeff8;
+}
+
+.description-container p{
+    padding: 0 0 12px 0;
+}
+
+.in-container{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #96969656;
+}
+
+.nutrition-value {
+    font-weight: bold;
+    color: #854343;
+}
+
+/* ★★★★ Images ★★★★ */
+
+img{
+    border-radius: 16px;
+}
+
+/* ★★★★ Lists ★★★★ */
+
+ul, ol {
+  list-style-position: outside;
+  margin-left: 0;
+  padding-left: 1.5rem;
+}
+
+li {
+  padding-left: 1rem;
+  margin-left: 0;
+  text-indent: 0;
+  padding-bottom: 5px;
+}
+
+li::marker{
+    color: #854343;
+    font-weight: bold;
+}
+
+/* ★★★★ Table ★★★★ */
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table td{
+    padding: 10px 30px;
+    text-align: left;
+    border-bottom: .5px solid #96969656;
+}
+
+
+/* ★★★★ Footer ★★★★ */
+
+.attribution{
+    margin-top: 20px;
+    font-size: 13px; 
+    text-align: center;
+}
+
+.attribution a { 
+    color: #856a1e; 
+}
+
+/* ★★★★ Responsive Design ★★★★ */
+@media (max-width: 700px) {
+  .recipe-container {
+    width: 80%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  img {
+    width: 100%;   
+    height: auto;
+  }
+
+  ul, ol {
+    padding-left: 1rem;
+  }
+}
